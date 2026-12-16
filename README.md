@@ -1,11 +1,16 @@
-### Hi there 👋, I'm
+### Hi there 👋, I'm Mohammed Uzair
 
 <img src="https://raw.githubusercontent.com/UZA1R/UZA1R/master/asset/github_header_asset.jpg" alt="Banner">
-I'm a passionate Android application developer, creating meaningful, pragmatic applications that brings bundle of happiness to my users. 
-I have hands on expertise on applications from banking to e-commerce sector.
+
+I'm a Senior Android engineer based in Berlin, creating meaningful, pragmatic apps that bring a bundle of happiness to their users.
+I have 10+ years of hands-on experience in Kotlin and Jetpack Compose, across payments, regulated medical devices, e-commerce and FMCG.
+
+## What I'm up to 🛠️
+- 🎨 Building Compose interfaces with designers, with shared component libraries, design tokens and a bit of motion.
+- 🧪 Writing tested, maintainable Kotlin: coroutines, Flow, MVVM/MVI, multi-module apps.
+- 🚗 Recent side project: [car-ranking-comparison](https://github.com/mohammed-uzair/car-ranking-comparison), a tested Kotlin used-car ranking built on German reliability data.
 
 ## Find me around the web 🌎 <a href="https://github.com/UZA1R"><img align="left" width="150" height="150" src="https://raw.githubusercontent.com/UZA1R/UZA1R/master/asset/side_hustle_asset.png"></a>
-- 📫 You can always reach out to me, I will be Sharing updates on <a href="https://www.linkedin.com/in/mohammeduzair19/">LinkedIn</a> 💼 
-- 💬 Ask me about Software engineering and Android application development, I will be delighted to help you.
--   Find my random animations on <a href="https://lottiefiles.com/uzairestic">LottieFiles
-
+- 📫 You can always reach out to me. I share updates on <a href="https://www.linkedin.com/in/mohammeduzair19/">LinkedIn</a> 💼
+- 💬 Ask me about software engineering and Android development, I'll be delighted to help.
+- ✨ Find my random animations on <a href="https://lottiefiles.com/uzairestic">LottieFiles</a>
