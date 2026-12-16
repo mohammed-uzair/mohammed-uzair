@@ -6,8 +6,8 @@ I'm a Senior Android engineer based in Berlin, creating meaningful, pragmatic ap
 I have 10+ years of hands-on experience in Kotlin and Jetpack Compose, across payments, regulated medical devices, e-commerce and FMCG.
 
 ## What I'm up to 🛠️
-- 🎨 Building Compose interfaces with designers, with shared component libraries, design tokens and a bit of motion.
 - 🤖 Exploring AI harness and frameworks to make the magic feel smooth and seamless when deploying.
+- 🎨 Building Compose interfaces with designers, with shared component libraries, design tokens and a bit of motion.
 - 🧪 Writing tested, maintainable Kotlin: coroutines, Flow, MVVM/MVI, multi-module apps.
 - 🚗 Recent side project: [car-ranking-comparison](https://github.com/mohammed-uzair/car-ranking-comparison), a tested Kotlin used-car ranking built on German reliability data.
 
